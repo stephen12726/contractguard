@@ -1,0 +1,11 @@
+.DS_Store
+api_key
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.vscode/
+*.log
